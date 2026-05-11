@@ -1,0 +1,215 @@
+/* ------------------------------------------------------------------ */
+/* Hero — overrides style.css for the landing page                     */
+/* ------------------------------------------------------------------ */
+
+.hero {
+    padding: 4rem 2rem 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 860px;
+    margin: 0 auto;
+    gap: 0;
+}
+
+/* Badge */
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #e8f5ee;
+    border: 1px solid #b6d9c3;
+    color: #1a6b3c;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    padding: 0.4rem 1.1rem;
+    border-radius: 999px;
+    margin-bottom: 2rem;
+}
+
+.hero-badge-dot {
+    width: 7px;
+    height: 7px;
+    background: #1a9e5c;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* Title */
+.hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.75rem, 6vw, 4.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin-bottom: 1.25rem;
+    font-style: normal;
+}
+
+.hero-title-accent {
+    display: block;
+    color: var(--accent);
+}
+
+/* Subtitle */
+.hero-subtitle {
+    font-size: 1.1rem;
+    color: var(--ink-muted);
+    line-height: 1.65;
+    max-width: 540px;
+    margin: 0 auto 2.25rem;
+}
+
+/* CTA buttons */
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 3.5rem;
+}
+
+.btn-hero {
+    display: inline-block;
+    background: var(--ink);
+    color: #fff;
+    padding: 0.8rem 1.75rem;
+    border-radius: var(--radius-md);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease; 
+}
+.btn-hero:hover { 
+    background-color: #1a4d2e; 
+    color: #ffffff;
+}
+
+/* ------------------------------------------------------------------ */
+/* Browser mock                                                         */
+/* ------------------------------------------------------------------ */
+
+.hero-mock {
+    width: 100%;
+    max-width: 720px;
+}
+
+.mock-browser {
+    background: #f1f0ed;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #e2e0da;
+}
+
+.mock-browser-bar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 16px 10px;
+}
+
+.mock-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.mock-dot-red    { background: #ff5f57; }
+.mock-dot-yellow { background: #febc2e; }
+.mock-dot-green  { background: #28c840; }
+
+.mock-browser-body {
+    padding: 0 12px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Stat cards */
+.mock-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.mock-stat-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+    text-align: left;
+}
+
+.mock-stat-label {
+    font-size: 0.75rem;
+    color: #9a9a9a;
+    margin-bottom: 0.3rem;
+}
+
+.mock-stat-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0f0f0f;
+    margin-bottom: 0.25rem;
+    letter-spacing: -0.02em;
+}
+
+.mock-stat-sub {
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.mock-stat-danger  { color: #e03e3e; }
+.mock-stat-success { color: #1a9e5c; }
+.mock-stat-muted   { color: #9a9a9a; }
+
+/* Bars */
+.mock-bars-section {
+    background: #fff;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.mock-bars-section .mock-bar-row {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.mock-bars-section .mock-cat {
+    font-size: 0.85rem;
+    color: #3a3a3a;
+    text-align: right;
+}
+
+.mock-bars-section .mock-bar-track {
+    height: 10px;
+    background: #ebebeb;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.mock-bars-section .mock-bar {
+    height: 100%;
+    border-radius: 999px;
+}
+
+.mock-bar-orange { background: #f0a030; }
+.mock-bar-blue   { background: #3b82f6; }
+.mock-bar-purple { background: #7c6ee0; }
+
+/* ------------------------------------------------------------------ */
+/* Responsive                                                           */
+/* ------------------------------------------------------------------ */
+
+@media (max-width: 640px) {
+    .mock-stats { grid-template-columns: 1fr; }
+    .hero-subtitle br { display: none; }
+    .hero-actions { flex-direction: column; align-items: center; }
+}
